@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Search Automator",
+  "version": "1.0.0",
+  "description": "Automatic words and phrases",
+  "permissions": ["tabs", "storage"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "commands": {
+    "start-search": {
+      "suggested_key": {
+        "default": "Alt+L"
+      },
+      "description": "Start automated searching"
+    },
+    "stop-search": {
+      "suggested_key": {
+        "default": "Alt+Shift+K"
+      },
+      "description": "Stop automated searching"
+    }
+  }
+}
